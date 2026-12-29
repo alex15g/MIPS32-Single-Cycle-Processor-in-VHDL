@@ -24,3 +24,8 @@ At the end of the execution, the processor enters an infinite loop (`J 23`) to p
 * **Hardware Description Language:** VHDL
 * **Development Environment:** Xilinx Vivado
 * **Hardware:** Digilent Nexys A7 (Artix-7 FPGA)
+
+## Project Structure
+* `src/`: VHDL sources, with `test_env.vhd` as the top module
+* `docs/`: documentation and schematics
+* `bitstream/`: ready-to-load `.bit` file
